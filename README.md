@@ -55,11 +55,19 @@ The adaptation component is shown under two alternative scaling scenarios: one a
 
 ## Pathway from RDF outputs to economic benefit
 
-The continuous-monitoring component is based on externally sourced throughput and wage inputs plus the explicit one-to-one monitoring assumption. The adaptation component is more assumption-sensitive and is therefore shown as facility- and workstation-scaled scenarios.
+The RDF project is positioned at the research-output end of a longer translation pathway. Its direct outputs are expected to include continual-learning and human-video-transfer methods, a formal definition and labelled dataset for bimanual failure, runtime failure-detection methods, hardware evidence, publications and benchmark assets. Delivering these outputs is within the project team's direct responsibility.
 
-The current analysis indicates an illustrative addressable recurring supervision-and-adaptation cost base of approximately NZ$4.2–4.6 million per season. The range reflects alternative scaling assumptions for engineering adaptation effort; it is not an estimate of observed sector expenditure.
+Subsequent economic benefit would require additional translation steps beyond the RDF award. These include field validation in representative operating environments, integration with production hardware and workflows, operational and cost validation, and adoption by end users. Follow-on external funding, industry collaboration and appropriate research-translation or commercialisation mechanisms could support these stages. These downstream outcomes are influenced by organisations and users outside the research team and are not presented as guaranteed RDF deliverables.
 
-An illustrative 50% reduction corresponds to approximately NZ$2.1–2.3 million per season in labour and engineering capacity. This is a scenario calculation, not a predicted project outcome.
+If subsequent validation and adoption are successful, Objective 1 could reduce engineering effort associated with policy updating as deployment conditions change, while Objective 3 could reduce the need for continuous human monitoring. The current kiwifruit scenario quantifies these two addressable components. Objective 2 provides a separate pathway to reducing robot-specific demonstration collection, but that component is not monetised in the present scenario.
+
+Under the stated assumptions, the current analysis identifies an illustrative addressable recurring supervision-and-adaptation cost base of approximately NZ$4.2–4.6 million per season. An illustrative 50% reduction corresponds to approximately NZ$2.1–2.3 million per season in labour and engineering capacity. These figures describe scenario-scale addressable costs and potential capacity release; they are not forecasts of savings attributable to the RDF project.
+
+Realised economic benefit would depend on subsequent technical validation, systems integration, deployment configuration, actual staffing and adaptation requirements, and industry adoption. The RDF therefore provides a line-of-sight to impact by generating and validating the research outputs needed for later translation, while recognising that control and attribution diminish further along the pathway.
+
+## Translation and release pathway
+
+Publications and selected research assets can support reproducibility and knowledge mobilisation. Where project outputs may have translational or commercial potential, release decisions will be made with appropriate University advice so that knowledge mobilisation can proceed while preserving suitable options for research translation, commercialisation and future industry collaboration.
 
 ## Evidence of commercial activity in New Zealand agricultural robotics
 
@@ -90,4 +98,4 @@ See [sources/source-list.md](sources/source-list.md).
 
 ## Version status
 
-Adaptation-cost audit complete. Salary evidence, explicit assumptions, alternative scaling scenarios, and contextual reconfiguration evidence are recorded.
+Economic scenario, adaptation-cost sensitivity, commercial-activity evidence, and the output-to-impact pathway have been audited and documented. Scenario outputs remain illustrative and are not presented as observed sector expenditure or predicted RDF outcomes.
