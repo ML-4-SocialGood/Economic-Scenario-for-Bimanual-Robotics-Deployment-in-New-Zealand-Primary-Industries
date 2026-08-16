@@ -51,7 +51,7 @@ The current scenario treats reductions in the addressable recurring monitoring a
 
 ## Evidence of commercial activity in New Zealand agricultural robotics
 
-Farmers Weekly reported a robotic kiwifruit packer operating in a New Zealand packhouse at 22 trays per minute. This is evidence for the reported benchmark used here; it is not treated as an industry-wide average.
+Commercial-activity evidence will be added following a separate source audit. The 22 trays/minute New Zealand robotic packer example is used in this evidence layer solely as the reported throughput benchmark for the scenario.
 
 ## Assumptions and limitations
 

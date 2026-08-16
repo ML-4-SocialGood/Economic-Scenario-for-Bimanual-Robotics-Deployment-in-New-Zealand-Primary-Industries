@@ -19,7 +19,7 @@
 | Operating time | 16 hours/day |
 | Continuous monitoring | one worker per operating workstation-equivalent |
 | Wage basis | NZ$23.95/hour wage floor |
-| Adaptation cost | approximately NZ$0.47–0.54 million/season; provisional |
+| Adaptation parameters | Provisional; to be audited and documented in the next evidence layer |
 | Illustrative reduction | 50% |
 
 Workstation-equivalents are throughput-normalisation constructs, not a census of installed robots. The reported 22 trays/minute benchmark is not an industry-wide average, and the wage floor is not a typical packhouse wage.
