@@ -2,44 +2,24 @@
 
 **Technical Report supporting the University of Auckland 2026 Research Development Fund proposal**
 
-**Status:** Draft technical report — Phase 1 evidence mapping
+**Status:** Draft technical report — Phase 2 prose draft
 **Date:** August 2026
 
 ## Executive Summary
 
-- The scenario uses New Zealand kiwifruit packing as the primary-industry deployment context.
-- The 2026 New Zealand kiwifruit harvest is approximately 225 million trays.
-- Approximately 39 packing facilities are used in the New Zealand kiwifruit industry.
-- A reported New Zealand automated tray-packing benchmark is 22 trays/minute.
-- The monitoring calculation uses the NZ$23.95/hour adult minimum-wage floor.
-- The adaptation calculation uses the NZ$102,115/year Automation Engineer salary anchor.
-- The continuous-monitoring component is NZ$4.082m/season.
-- The facility-scaled adaptation component is approximately NZ$0.16m/season.
-- The workstation-scaled adaptation component is approximately NZ$0.48m/season.
-- The combined addressable recurring cost scenario is approximately NZ$4.24–4.57m/season.
-- The proposal-level rounded range is approximately NZ$4.2–4.6m/season.
-- The illustrative 50% case is approximately NZ$2.1–2.3m/season.
-- The Objective 2 demonstration-collection benefit is not monetised.
-- The scenario is not observed sector expenditure.
-- The 50% case is not a predicted RDF outcome.
-- Realised benefit requires downstream validation, integration and adoption.
+This report presents an auditable economic scenario for bimanual robotics deployment in New Zealand primary industries in support of the University of Auckland 2026 Research Development Fund proposal. Kiwifruit packing provides the representative deployment context. The externally sourced inputs are an approximately 225 million-tray 2026 New Zealand kiwifruit harvest, approximately 39 packing facilities, a reported automated tray-packing benchmark of 22 trays/minute, the NZ$23.95/hour adult minimum-wage floor, and a NZ$102,115/year Automation Engineer salary anchor. The throughput benchmark is used for normalisation and is not treated as an industry-wide average.
 
-[PHASE 2: Convert the audited headline points above into a 250–350 word Executive Summary without strengthening any claim.]
+The scenario combines these inputs with explicit assumptions: a 90-day season, 16 operating hours per day, one paid worker continuously monitoring each operating workstation-equivalent, 250 salary-equivalent workdays per year, two adaptation events per season per scaling unit, and five engineer-days per event. Adaptation is evaluated using alternative facility-equivalent and workstation-equivalent scaling bases. Under these assumptions, the continuous-monitoring component is NZ$4.082 million per season and the adaptation component is approximately NZ$0.16–0.48 million per season. The combined scenario is approximately NZ$4.24–4.57 million per season, expressed at proposal level as an illustrative addressable recurring cost range of approximately NZ$4.2–4.6 million per season. An illustrative 50% reduction yields approximately NZ$2.1–2.3 million per season arithmetically.
+
+Objectives 1 and 3 provide the adaptation and continuous-monitoring pathways monetised in this scenario. Objective 2 may provide a separate benefit through reduced robot-specific demonstration collection, but that component is not monetised. The figures are neither observed sector expenditure nor predicted RDF savings. Realised benefit would require downstream technical validation, systems integration, operational and cost validation, suitable deployment configurations, and industry adoption. The purpose of the analysis is not to forecast project returns, but to establish a transparent, auditable line-of-sight from the deployment problems addressed by the RDF project to a plausible recurring cost base in a representative New Zealand primary-industry context.
 
 ## 1. Purpose and Scope
 
-- This report supports the University of Auckland 2026 RDF proposal.
-- It presents a scenario, not an economic forecast.
-- Kiwifruit packing is the New Zealand primary-industry deployment context.
-- Workstation-equivalents are throughput-normalisation constructs.
-- They are not a census of installed robots.
-- The scenario is not observed nationwide robotics expenditure.
-- It is not a forecast of RDF returns.
-- The 22 trays/minute rate is a throughput-normalisation benchmark, not an industry-wide average.
+This technical report supports the University of Auckland 2026 RDF proposal by documenting an economic scenario associated with recurring supervision and adaptation burdens in robotic deployment. New Zealand kiwifruit packing is used as the primary-industry context because the repository contains audited evidence for sector throughput, packing facilities and a reported automated packing rate. The analysis connects those inputs to an explicit calculation chain; it does not present a sector census or an economic forecast.
 
-Workstation-equivalents are throughput-normalisation constructs, not a census of installed robots.
+Workstation-equivalents are throughput-normalisation constructs, not a census of installed robots. The reported 22 trays/minute rate is used to normalise seasonal throughput and is not an industry-wide average. The analysis does not claim that all New Zealand kiwifruit is processed by the cited equipment or in the cited format, or that the resulting workstation-equivalents correspond to installed robotic systems.
 
-[PHASE 2: Develop these scope boundaries into approximately 2–3 concise paragraphs.]
+The resulting cost range is a modelled scenario under stated assumptions. It is not observed national robotics expenditure, observed sector expenditure, or a forecast of RDF returns. Its role is to make the evidence, assumptions, calculations and limitations inspectable while preserving the distinction between research outputs, downstream translation and any economic benefit that might later be realised.
 
 ## 2. Scenario Definition
 
@@ -51,75 +31,69 @@ Workstation-equivalents are throughput-normalisation constructs, not a census of
 | Sector context | Packing facilities | approximately 39 | externally sourced fact |
 | Throughput | Automated tray-packing benchmark | 22 trays/minute | externally sourced fact |
 | Labour cost | Adult minimum wage | NZ$23.95/hour | externally sourced fact |
-| Engineering cost | Automation Engineer salary | NZ$102,115/year | central salary input |
+| Engineering cost | Automation Engineer salary | NZ$102,115/year | externally sourced fact / central calculation input |
 | Operations | Operating season | 90 days | explicit modelling assumption |
 | Operations | Operating time | 16 hours/day | explicit modelling assumption |
-| Monitoring | Continuous monitoring | 1 worker/workstation-equivalent | explicit modelling assumption |
+| Monitoring | Continuous monitoring | one paid worker per operating workstation-equivalent | explicit modelling assumption |
 | Engineering cost | Salary-equivalent workdays | 250/year | explicit modelling assumption |
 | Adaptation | Adaptation frequency | 2 events/season/scaling unit | illustrative modelling assumption |
 | Adaptation | Engineering effort | 5 engineer-days/event | illustrative modelling assumption |
 | Adaptation | Adaptation scaling | facility-equivalent and workstation-equivalent | structural sensitivity |
 | Reduction | Reduction case | 50% | illustrative scenario |
 
+The first five parameters are externally sourced facts, with the salary also serving as the central adaptation calculation input. Operating conditions and monitoring are explicit modelling assumptions, while adaptation frequency and engineering effort are illustrative modelling assumptions rather than observed industry averages. The alternative adaptation scaling bases represent structural sensitivity, and the 50% case is an illustrative reduction scenario rather than a predicted outcome.
+
 ## 3. Evidence Base
 
 ### 3.1 Sector throughput
 
-- **Audited value:** Approximately 225 million trays in the 2026 New Zealand kiwifruit harvest.
-- **Source organisation:** New Zealand Kiwifruit Growers Incorporated (NZKGI).
-- **Exact role in analysis:** Sector-throughput numerator used to derive sector-wide workstation-equivalents.
-- **Existing limitation/interpretation:** The published value is approximate, with only small volumes remaining on orchards at publication.
+New Zealand Kiwifruit Growers Incorporated reported that approximately 225 million trays of kiwifruit were harvested in New Zealand in 2026, with only small volumes remaining on orchards at publication [1]. This value is the sector-throughput input and supplies the numerator for the sector-wide workstation-equivalent calculation. It remains an approximate published total rather than a count produced by this analysis.
 
 ### 3.2 Packing facilities
 
-- **Audited value:** Approximately 39 packing facilities used in the New Zealand kiwifruit industry.
-- **Source organisation:** New Zealand Kiwifruit Growers Incorporated (NZKGI).
-- **Exact role in analysis:** Denominator used to derive workstation-equivalents per facility-equivalent and scaling unit for the facility-scaled adaptation scenario.
-- **Existing limitation/interpretation:** The facility count is approximate.
+New Zealand Kiwifruit Growers Incorporated lists approximately 39 packing facilities used in the New Zealand kiwifruit industry [2]. The analysis uses this approximate count for facility normalisation, deriving workstation-equivalents per facility-equivalent, and as the scaling basis for the facility-scaled adaptation scenario. It is not used to infer that facilities have uniform equipment, throughput or operating arrangements.
 
 ### 3.3 Automated packing throughput benchmark
 
-- **Audited value:** 22 trays/minute.
-- **Source organisation:** Farmers Weekly, published by AgriHQ Ltd.
-- **Exact role in analysis:** Throughput-normalisation benchmark used to calculate seasonal throughput per workstation-equivalent.
-- **Existing limitation/interpretation:** The value is a reported New Zealand robotic-packer benchmark, not an industry-wide average.
+Farmers Weekly, published by AgriHQ Ltd, reported a robotic packer in a New Zealand kiwifruit packhouse operating at 22 trays/minute [3]. The rate is used only as the throughput-normalisation benchmark for calculating seasonal output per workstation-equivalent. It is a reported example, not an industry-wide average, and the analysis does not claim that all New Zealand kiwifruit is handled by the cited system or format.
 
 ### 3.4 Monitoring wage floor
 
-- **Audited value:** NZ$23.95/hour from 1 April 2026.
-- **Source organisation:** Employment New Zealand.
-- **Exact role in analysis:** Wage-floor input for the continuous-monitoring cost scenario.
-- **Existing limitation/interpretation:** The value is a transparent wage floor, not a typical packhouse wage.
+Employment New Zealand records an adult minimum wage of NZ$23.95/hour from 1 April 2026 [4]. This figure provides a transparent wage-floor input for the continuous-monitoring cost calculation. It is not presented as a typical packhouse wage and therefore should be interpreted as a clearly specified cost basis within the scenario rather than evidence of actual monitoring pay.
 
 ### 3.5 Automation-engineering salary anchor
 
-- **Audited value:** NZ$102,115/year average advertised Automation Engineer salary in the Engineering category.
-- **Source organisation:** SEEK New Zealand.
-- **Exact role in analysis:** Central adaptation calculation input used to derive engineer-day cost.
-- **Existing limitation/interpretation:** SEEK states that its salary insights are based on full-time salary ranges disclosed by employers in SEEK job advertisements.
+SEEK New Zealand reports an average advertised Automation Engineer salary of NZ$102,115/year in the Engineering category [5]. SEEK states that its salary insights use full-time salary ranges disclosed by employers in SEEK job advertisements. The NZ$102,115 value is the central adaptation calculation input and is converted to an engineer-day cost using the explicit 250-workday assumption.
 
 ### 3.6 Engineering-salary contextual cross-check
 
-- **Audited value:** Most-common annual pay range of NZ$68,000–109,000 and an upper pay figure of NZ$135,000 for mechatronics engineer, with related titles including robotics engineer and automation engineer.
-- **Source organisation:** Tahatū Career Navigator, Tertiary Education Commission Te Amorangi Mātauranga Matua.
-- **Exact role in analysis:** Contextual corroboration for the central engineering-salary input.
-- **Existing limitation/interpretation:** This evidence is not a second calculation input.
+Tahatū Career Navigator lists a most-common annual pay range of NZ$68,000–109,000 and an upper pay figure of NZ$135,000 for mechatronics engineer, with related titles including robotics engineer and automation engineer [6]. This source provides contextual corroboration for the salary anchor. It is not a second calculation input, and no value from its pay range enters the calculation chain.
 
 ## 4. Calculation Method
 
 ### 4.1 Seasonal throughput per workstation-equivalent
 
+The reported 22 trays/minute benchmark is applied across the assumed 16-hour operating day and 90-day season. This produces a throughput-normalisation capacity rather than an installed-machine count:
+
 `22 × 60 × 16 × 90 = 1,900,800 trays/workstation-equivalent/season`
 
 ### 4.2 Sector-wide workstation-equivalents
+
+Dividing the approximate sector harvest by the normalised seasonal throughput gives the sector-wide throughput requirement expressed as workstation-equivalents:
 
 `225,000,000 ÷ 1,900,800 = 118.37 workstation-equivalents`
 
 ### 4.3 Workstation-equivalents per facility-equivalent
 
+The sector-wide throughput requirement is then divided by the approximate facility count to provide a facility-normalised value:
+
 `118.37 ÷ 39 = 3.04`
 
+The resulting 3.04 value is workstation-equivalents per facility-equivalent. It is not an assertion about the equipment installed at any particular facility.
+
 ### 4.4 Continuous-monitoring component
+
+The monitoring component applies the wage-floor input to one paid worker for every operating workstation-equivalent across the assumed operating period:
 
 `118.37 × 16 × 90 × NZ$23.95 = NZ$4.082m/season`
 
@@ -127,19 +101,27 @@ The monitoring calculation represents an explicit one-to-one continuous-monitori
 
 ### 4.5 Engineer-day cost
 
+The central advertised salary input is converted to an engineer-day rate using the 250 salary-equivalent workday assumption:
+
 `NZ$102,115 ÷ 250 = NZ$408.46/engineer-day`
 
 ### 4.6 Adaptation component
 
+The adaptation calculation uses the illustrative assumptions of two events per season per scaling unit and five engineer-days per event. The first scenario treats each facility-equivalent as an adaptation scaling unit.
+
 Facility scaling:
 
 `39 × 2 × 5 × NZ$408.46 = NZ$159,299 ≈ NZ$0.16m/season`
+
+The alternative scenario treats each workstation-equivalent as the scaling unit.
 
 Workstation scaling:
 
 `118.37 × 2 × 5 × NZ$408.46 = NZ$483,494 ≈ NZ$0.48m/season`
 
 These are alternative scaling scenarios, not a confidence interval.
+
+Neither basis is presented as an observed industry-wide adaptation practice. Showing both keeps the effect of the scaling choice visible without adding a further sensitivity case.
 
 ## 5. Results and Sensitivity
 
@@ -154,60 +136,40 @@ These are alternative scaling scenarios, not a confidence interval.
 | Proposal-level combined range | Rounded | approximately NZ$4.2–4.6m |
 | Illustrative reduction | 50% | approximately NZ$2.1–2.3m |
 
+Within this scenario, continuous monitoring is the dominant calculated component at NZ$4.082 million per season. This is a consequence of the explicit one-to-one monitoring configuration, operating assumptions and wage-floor input, not an observed industry fact. The adaptation component is approximately NZ$0.16–0.48 million per season depending on whether it is scaled by facility-equivalents or workstation-equivalents. Combining the monitoring and alternative adaptation results gives approximately NZ$4.24–4.57 million per season, which is reported at proposal level as approximately NZ$4.2–4.6 million per season.
+
 ### 5.1 Structural sensitivity
 
-- The range is driven by alternative adaptation scaling units.
-- It represents structural sensitivity to the adaptation scaling unit.
-- It does not represent statistical uncertainty.
-- It is not a confidence interval.
-- Neither scaling rule is claimed to be observed industry-wide practice.
+The range represents structural sensitivity to the adaptation scaling unit. Its lower end uses facility-equivalent scaling, while its upper end uses workstation-equivalent scaling. The difference is therefore a transparent consequence of alternative model structures, not statistical uncertainty and not a confidence interval. Neither scaling rule is claimed to be observed industry-wide practice.
 
 ## 6. Interpretation of the Economic Scenario
 
-- Approximately NZ$4.2–4.6m is an illustrative addressable recurring supervision-and-adaptation cost base.
-- It is not observed sector expenditure.
-- Approximately NZ$2.1–2.3m is an illustrative 50% scenario.
-- It is not predicted RDF savings.
-- Objective 1 contributes the adaptation pathway.
-- Objective 3 contributes the monitoring pathway.
-- Objective 2 offers a separate demonstration-collection pathway.
-- Objective 2 is not monetised.
+The proposal-level range of approximately NZ$4.2–4.6 million per season describes an illustrative addressable recurring supervision-and-adaptation cost base under the stated assumptions. It combines a one-to-one continuous-monitoring scenario with the two alternative adaptation scaling bases. It is not observed sector expenditure and does not establish that organisations currently incur these costs in the modelled configuration. In this report, **addressable cost base ≠ realised economic benefit**.
 
-[PHASE 2: Explain the distinction between addressable cost base and realised economic benefit.]
+Applying an illustrative 50% reduction to the combined range produces approximately NZ$2.1–2.3 million per season arithmetically. That result is not predicted RDF savings and does not attribute a realised financial outcome to a research milestone. Actual labour or engineering capacity released, and any realised operating-cost reduction, would depend on subsequent validation, integration, deployment configuration, actual staffing and adaptation requirements, and adoption.
+
+The monetised pathways correspond to Objectives 1 and 3. Objective 1 maps to engineering effort associated with policy updating or adaptation as deployment conditions change, while Objective 3 maps to the burden of continuous human monitoring. Objective 2 may provide a separate pathway through reduced robot-specific demonstration collection, but that component is not monetised in the present scenario. Keeping it outside the calculation avoids assigning a monetary value without an audited evidence and assumption chain.
 
 ## 7. Commercial and Translation Context in New Zealand Agricultural Automation
 
 ### 7.1 LeaderBrand LaserTech Project
 
-- The Ministry for Primary Industries lists NZ$489,375 of public funding.
-- Co-investment is NZ$734,064.
-- Total project investment is NZ$1,223,439.
-- The project runs for two years.
-- It trials AI-enabled laser-weeding technology in Gisborne.
-- It collects performance, cost and return-on-investment information to inform future adoption decisions.
+The Ministry for Primary Industries lists NZ$489,375 of public funding and NZ$734,064 of co-investment for the two-year LeaderBrand LaserTech Project, giving total project investment of NZ$1,223,439 [9]. The project trials AI-enabled laser-weeding technology in Gisborne and collects performance, cost and return-on-investment information to inform future adoption decisions. It is relevant here only as contextual evidence of deployment-oriented co-investment and adoption-oriented field evaluation in New Zealand agricultural automation; it is not evidence for bimanual manipulation specifically.
 
 ### 7.2 Yamaha Motor and Robotics Plus
 
-- The acquisition was completed in April 2025.
-- Robotics Plus is a Tauranga-based agricultural-automation company.
-- Yamaha Motor obtained 100% of voting rights after the acquisition.
-- The acquisition cost was ¥9.052 billion.
-- Cash consideration was ¥4.152 billion, stated as NZ$47.6 million.
-- The fair value of Yamaha Motor's pre-existing equity interest was ¥4.900 billion.
+Yamaha Motor completed its acquisition of Tauranga-based agricultural-automation company Robotics Plus in April 2025 and obtained 100% of voting rights [10]. Yamaha's FY2025 report records an acquisition cost of ¥9.052 billion, comprising ¥4.152 billion in cash consideration, stated as NZ$47.6 million, and ¥4.900 billion representing the fair value of Yamaha's pre-existing equity interest. The acquisition cost should therefore not be interpreted as ¥9.052 billion paid entirely in cash.
 
 ### 7.3 Interpretation
 
-- These examples provide contextual evidence of investment and translation activity in New Zealand agricultural automation.
-- They are not calculation inputs.
-- They do not establish project-specific market demand.
-- They do not establish adoption or commercial returns for the proposed bimanual robotics research.
+Together, these cases provide contextual evidence of deployment-oriented co-investment, field evaluation and strategic corporate investment within New Zealand agricultural automation. They occupy different points in a broader translation context and are not calculation inputs for the kiwifruit scenario. Neither case establishes project-specific market demand, adoption, or commercial returns for the proposed bimanual robotics research.
 
 ## 8. Pathway from RDF Research Outputs to Economic Benefit
 
 ```text
 RDF research outputs
 ↓
-Methods, datasets, runtime detector, hardware evidence, publications, benchmark assets
+Continual-learning and human-video-transfer methods; a formal definition and labelled dataset for bimanual failure; runtime failure-detection methods; hardware evidence; publications; and benchmark assets
 ↓
 Subsequent field validation
 ↓
@@ -228,22 +190,17 @@ Potential realised economic impact:
 - productivity benefit
 ```
 
-- Direct RDF outputs are within the project team's control.
-- Later translation may require external funding, industry collaboration and/or suitable translation mechanisms.
-- Field validation, systems integration and adoption are downstream, not guaranteed RDF deliverables.
-- Control and attribution diminish downstream.
-- Realised benefit depends on technical validation, integration, deployment configuration, actual staffing and adaptation requirements, and adoption.
+The direct RDF outputs sit within the project team's responsibility. They comprise the research methods, failure definition and labelled dataset, runtime failure-detection methods, hardware evidence, publications and benchmark assets shown at the start of the pathway. Delivering those outputs does not itself establish operating-cost reduction. Subsequent field validation, systems integration with production hardware and workflows, and operational and cost validation would be needed before adoption could support the potential operating outcomes shown.
+
+Later translation may require external funding, industry collaboration and suitable research-translation or commercialisation mechanisms. Field validation, integration and industry adoption are downstream outcomes influenced by organisations and users beyond the research team and are not guaranteed RDF deliverables. Control and attribution diminish along the pathway. Any realised benefit would depend on technical validation, systems integration, deployment configuration, actual staffing and adaptation requirements, and adoption; accordingly, the pathway does not map an RDF milestone directly to savings.
 
 ## 9. Translation, Knowledge Mobilisation and Commercialisation
 
-- Publications can support dissemination.
-- Selected research assets can support reproducibility and knowledge mobilisation.
-- Release decisions for outputs that may have translational or commercial potential should be made with appropriate University advice.
-- These decisions should preserve suitable options for research translation, commercialisation and future industry collaboration.
+Publications can support dissemination, while selected research assets may support reproducibility and knowledge mobilisation. Where outputs may have translational or commercial potential, release decisions should be made with appropriate University advice so that knowledge mobilisation can proceed while preserving suitable options for research translation, commercialisation and future industry collaboration. This position neither commits all methods, data, code or benchmark assets to open release nor states that outputs will be kept closed, and it does not assume patentability or guarantee that commercialisation will occur.
 
 ## 10. Limitations
 
-- Workstation-equivalents are throughput-normalisation constructs.
+- Workstation-equivalents are throughput-normalisation constructs, not a census of installed robots.
 - The 22 trays/minute benchmark is not an industry-wide average.
 - NZ$23.95/hour is a wage floor, not a typical packhouse wage.
 - The 90-day operating season is an assumption.
@@ -264,11 +221,11 @@ Potential realised economic impact:
 
 ## 11. Conclusion
 
-1. The scenario establishes an auditable recurring supervision-and-adaptation cost base under explicit assumptions.
-2. Realised benefit requires downstream validation, integration and adoption.
-3. The value of the scenario is its line-of-sight between research-targeted deployment problems and the scale of recurring operating burdens that successful later translation could potentially address.
+This report establishes an auditable recurring supervision-and-adaptation cost base for a representative New Zealand primary-industry context under explicit assumptions. Its calculation chain separates externally sourced facts, modelling assumptions, derived results and contextual evidence. The proposal-level range of approximately NZ$4.2–4.6 million per season is therefore an illustrative addressable scenario rather than observed sector expenditure, and the approximately NZ$2.1–2.3 million 50% case is an arithmetic illustration rather than predicted RDF savings.
 
-[PHASE 2: Convert these points into a concise three-paragraph conclusion.]
+The economic interpretation remains conditional on translation beyond the RDF research outputs. Realised benefit would require technical and field validation, integration with production systems and workflows, operational and cost validation, suitable deployment configurations, actual staffing and adaptation requirements, and industry adoption. These downstream stages are not guaranteed RDF deliverables, and the research team's control and attribution diminish as the pathway progresses.
+
+Within those boundaries, the scenario links the adaptation and monitoring burdens associated with Objectives 1 and 3 to a transparent recurring cost base. Objective 2 retains a separate potential pathway through reduced robot-specific demonstration collection but is not monetised. The value of the scenario is therefore not as a forecast, but as an auditable line-of-sight between the deployment problems targeted by the research and the scale of recurring operating burdens that successful later translation could potentially address.
 
 ## References
 
