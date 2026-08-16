@@ -67,3 +67,23 @@
 - **Exact claim supported:** The case study reports that a Line Lead can change over the robot to new pack configurations, including end-of-arm tooling changes, in ten minutes or less.
 
 These two sources are contextual evidence showing that robotic reconfiguration time varies substantially by system and task. They are not calculation inputs and do not substantiate the illustrative 5-engineer-day assumption.
+
+## Commercial activity in New Zealand agricultural automation
+
+### LeaderBrand LaserTech Project
+
+- **Title:** Primary sector investment projects / LeaderBrand LaserTech Project
+- **Organisation/publisher:** Ministry for Primary Industries, New Zealand Government
+- **Date:** Project start 20 February 2026
+- **URL:** https://www.mpi.govt.nz/funding-rural-support/sustainable-food-fibre-futures/primary-sector-investment-projects
+- **Exact claim supported:** MPI lists NZ$489,375 of public funding and NZ$734,064 of co-investment for the two-year LeaderBrand LaserTech Project, giving a total project investment of NZ$1,223,439. The project trials AI-enabled laser-weeding technology in Gisborne and collects performance, cost and return-on-investment data to inform future adoption decisions.
+
+### Yamaha Motor acquisition of Robotics Plus
+
+- **Title:** Business Results for the Fiscal Year Ended December 31, 2025
+- **Organisation/publisher:** Yamaha Motor Co., Ltd.
+- **Date:** FY2025 report; acquisition completed 1 April 2025
+- **URL:** https://global.yamaha-motor.com/ir/library/report/pdf/2025/2025report-e.pdf
+- **Exact claim supported:** Yamaha Motor completed the acquisition of Tauranga-based Robotics Plus in April 2025 and obtained 100% of voting rights. The report records an acquisition cost of ¥9.052 billion, comprising ¥4.152 billion in cash consideration, stated as NZ$47.6 million, and ¥4.900 billion representing the fair value of Yamaha's pre-existing equity interest.
+
+These sources are contextual evidence of deployment-oriented co-investment and strategic corporate investment in New Zealand agricultural automation. They are not calculation inputs and do not demonstrate project-specific market demand, adoption, or commercial returns for the proposed bimanual robotics research.

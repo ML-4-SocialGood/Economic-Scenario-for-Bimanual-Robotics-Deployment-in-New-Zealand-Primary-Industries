@@ -63,7 +63,13 @@ An illustrative 50% reduction corresponds to approximately NZ$2.1–2.3 million 
 
 ## Evidence of commercial activity in New Zealand agricultural robotics
 
-Commercial-activity evidence will be added following a separate source audit. The 22 trays/minute New Zealand robotic packer example is used in this evidence layer solely as the reported throughput benchmark for the scenario.
+Recent activity provides contextual evidence that New Zealand agricultural automation is attracting both deployment-oriented co-investment and international corporate investment.
+
+The Ministry for Primary Industries lists NZ$489,375 of public funding and NZ$734,064 of co-investment for LeaderBrand's two-year LaserTech Project, a total project investment of NZ$1,223,439. The project is trialling AI-enabled laser-weeding technology in Gisborne and will collect performance, cost and return-on-investment data to inform future adoption decisions.
+
+At a different stage of the translation pathway, Yamaha Motor completed its acquisition of Tauranga-based agricultural-automation company Robotics Plus in April 2025. Yamaha's FY2025 financial report records an acquisition cost of ¥9.052 billion, comprising ¥4.152 billion in cash consideration (NZ$47.6 million) and ¥4.900 billion representing the fair value of Yamaha's pre-existing equity interest.
+
+These examples provide contextual evidence of investment and translation activity in New Zealand agricultural automation. They are not calculation inputs and do not establish project-specific demand, adoption, or commercial returns for the proposed bimanual robotics research.
 
 ## Assumptions and limitations
 
