@@ -57,6 +57,8 @@ New Zealand Kiwifruit Growers Incorporated lists approximately 39 packing facili
 
 Farmers Weekly, published by AgriHQ Ltd, reported a robotic packer in a New Zealand kiwifruit packhouse operating at 22 trays/minute [3]. The rate is used only as the throughput-normalisation benchmark for calculating seasonal output per workstation-equivalent. It is a reported example, not an industry-wide average, and the analysis does not claim that all New Zealand kiwifruit is handled by the cited system or format.
 
+The benchmark is used only to normalise throughput; it is not used as evidence about the configuration or capabilities of the proposed bimanual system.
+
 ### 3.4 Monitoring wage floor
 
 Employment New Zealand records an adult minimum wage of NZ$23.95/hour from 1 April 2026 [4]. This figure provides a transparent wage-floor input for the continuous-monitoring cost calculation. It is not presented as a typical packhouse wage and therefore should be interpreted as a clearly specified cost basis within the scenario rather than evidence of actual monitoring pay.
@@ -141,6 +143,8 @@ Within this scenario, continuous monitoring is the dominant calculated component
 ### 5.1 Structural sensitivity
 
 The range represents structural sensitivity to the adaptation scaling unit. Its lower end uses facility-equivalent scaling, while its upper end uses workstation-equivalent scaling. The difference is therefore a transparent consequence of alternative model structures, not statistical uncertainty and not a confidence interval. Neither scaling rule is claimed to be observed industry-wide practice.
+
+Two recorded reconfiguration examples—from a reconfigurable-workstation study [7] and a vendor case study [8]—are retained only as contextual evidence of variation across settings; neither is used to calibrate the illustrative five-engineer-day assumption.
 
 ## 6. Interpretation of the Economic Scenario
 
