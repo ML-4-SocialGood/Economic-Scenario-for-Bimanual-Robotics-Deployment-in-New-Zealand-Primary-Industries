@@ -12,7 +12,7 @@
 | New Zealand adult minimum wage from 1 April 2026 | NZ$23.95/hour |
 | SEEK average advertised Automation Engineer salary, Engineering category | NZ$102,115/year |
 
-SEEK states that its salary insights are based on full-time salary ranges disclosed by employers in SEEK job advertisements. The SEEK figure is the central salary input. Tāhatu Career Navigator provides contextual corroboration for mechatronics engineer and related titles, including robotics engineer and automation engineer, but is not a second calculation input.
+SEEK states that its salary insights are based on full-time salary ranges disclosed by employers in SEEK job advertisements. The SEEK figure is the central salary input. Tahatū Career Navigator provides contextual corroboration for mechatronics engineer and related titles, including robotics engineer and automation engineer, but is not a second calculation input.
 
 ### Explicit modelling assumptions
 

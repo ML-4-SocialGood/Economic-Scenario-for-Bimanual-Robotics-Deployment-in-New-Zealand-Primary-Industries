@@ -34,19 +34,19 @@
 
 ## Automation-engineering salary anchor
 
-- **Title:** Automation Engineer salary in Napier
+- **Title:** Automation Engineer salary
 - **Organisation/publisher:** SEEK New Zealand
 - **Date:** Undated; accessed 16 August 2026
-- **URL:** https://www.seek.co.nz/career-advice/role/automation-engineer/salary/in-napier
+- **URL:** https://www.seek.co.nz/career-advice/role/automation-engineer/salary
 - **Exact claim supported:** For the occupation Automation Engineer, SEEK lists Engineering as an industry category with an average advertised salary of NZ$102,115 per year. SEEK states that its salary insights are based on full-time salary ranges disclosed by employers in SEEK job advertisements. This is the central salary input for the adaptation calculation.
 
 ## Engineering-salary contextual cross-check
 
 - **Title:** Mechatronics engineer
-- **Organisation/publisher:** Tāhatu Career Navigator, Tertiary Education Commission Te Amorangi Mātauranga Matua
+- **Organisation/publisher:** Tahatū Career Navigator, Tertiary Education Commission Te Amorangi Mātauranga Matua
 - **Date:** Undated; accessed 16 August 2026
 - **URL:** https://tahatu.govt.nz/work/explore-career-ideas/occupation/T00189-mechatronics-engineer
-- **Exact claim supported:** Tāhatu lists mechatronics engineer with related titles including robotics engineer and automation engineer, a most-common annual pay range of NZ$68,000–109,000, and an upper pay figure of NZ$135,000. This source is contextual corroboration and is not a calculation input.
+- **Exact claim supported:** Tahatū lists mechatronics engineer with related titles including robotics engineer and automation engineer, a most-common annual pay range of NZ$68,000–109,000, and an upper pay figure of NZ$135,000. This source is contextual corroboration and is not a calculation input.
 
 ## Context for adaptation-time uncertainty
 

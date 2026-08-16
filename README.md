@@ -13,7 +13,7 @@ This evidence note supports the University of Auckland 2026 RDF proposal. It rec
 - A New Zealand robotic kiwifruit packer was reported at 22 trays per minute.
 - The New Zealand adult minimum wage effective from 1 April 2026 is NZ$23.95 per hour.
 - SEEK reports an average advertised Automation Engineer salary of NZ$102,115 per year in the Engineering category. This is the central salary input for the adaptation calculation.
-- Tāhatu Career Navigator lists mechatronics engineer, including related titles such as robotics engineer and automation engineer, with a most-common annual pay range of NZ$68,000–109,000 and an upper pay figure of NZ$135,000. This is contextual corroboration, not a second calculation input.
+- Tahatū Career Navigator lists mechatronics engineer, including related titles such as robotics engineer and automation engineer, with a most-common annual pay range of NZ$68,000–109,000 and an upper pay figure of NZ$135,000. This is contextual corroboration, not a second calculation input.
 
 ### Explicit modelling assumptions
 
@@ -70,7 +70,7 @@ Commercial-activity evidence will be added following a separate source audit. Th
 - Workstation-equivalents are throughput-normalisation constructs, not a census of installed robots.
 - The 22 trays-per-minute rate is a reported benchmark, not an industry-wide average.
 - NZ$23.95 per hour is a transparent wage-floor assumption, not a typical packhouse wage.
-- The SEEK NZ$102,115 annual salary is the central adaptation calculation input; the Tāhatu pay range is contextual corroboration only.
+- The SEEK NZ$102,115 annual salary is the central adaptation calculation input; the Tahatū pay range is contextual corroboration only.
 - The 250 salary-equivalent workdays per year is a modelling assumption.
 - The 2 adaptation events per season and 5 engineer-days per event are illustrative assumptions, not observed New Zealand industry averages.
 - Facility-equivalent and workstation-equivalent adaptation scaling are alternative scenarios, not a confidence interval or observed industry-wide practice.
