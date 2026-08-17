@@ -61,38 +61,38 @@ Recruitment, company and patent sources are not treated as independent validatio
 - **Type:** Company/industry — primary company statement.
 - **Important limitations:** Self-reported and not independently audited. It describes a 2022 company operation, not the current national manual share, a 2026 market share or a proven lower bound. It cannot be generalised to all processors or product forms.
 
-### S5 — Human opening productivity input
+### S5 — Human opening productivity and opener-specific earnings input
 
 - **Full title:** “Seafood Process Workers — Blenheim”
 - **Organisation/publisher:** Talley’s Limited recruitment copy reproduced by Joblum
 - **Publication date:** Posted 18 January 2023
 - **URL:** <https://nz.joblum.com/job/seafood-process-workers-blenheim/1015735>
 - **Exact claims supported:** The advertisement states that contract piece rates applied when opening mussels, with estimated actual earnings over NZ$28 per hour for an 8.5-hour day with an average of 11,000 mussels; it also listed opening among the work tasks.
-- **Evidentiary role:** Supplies the 11,000-mussel and 8.5-hour paired productivity input.
+- **Evidentiary role:** Supplies the paired 11,000-mussel and 8.5-hour productivity input. Its “over NZ$28 per hour” estimate also supports use of exactly NZ$28.00 per hour as a conservative opener-specific comparison benchmark.
 - **Type:** Media/recruitment/contextual — third-party reproduction of employer recruitment copy.
-- **Important limitations:** Employer recruitment estimate, not a peer-reviewed or independent time-and-motion study. The population, averaging method, product condition, breaks and range across workers are not reported. It is not a national productivity mean and may not describe current practice.
+- **Important limitations:** Employer recruitment estimate, not a peer-reviewed or independent time-and-motion study. The population, averaging method, product condition, breaks and range across workers are not reported. It is not a national productivity or wage mean and may not describe current practice. The source states “over NZ$28 per hour”; using exactly NZ$28.00 is a conservative point benchmark, not an upper wage bound.
 
 ### S6 — Current Talley’s opener-role evidence
 
-- **Full title:** “Seafood processor — Blenheim”
-- **Organisation/publisher:** Talley’s Group Limited, Ready Careers portal
-- **Publication date:** Live on 18 August 2026; no posting date displayed
-- **URL:** <https://talleys.readycareers.io/job/seafood-processor-blenheim/blenheim/180>
-- **Exact claims supported:** Recruitment for the new mussel season at the half-shell factory included mussel opener positions on day and night shifts.
-- **Evidentiary role:** Current evidence that the opener occupation remains present at a major New Zealand processor.
-- **Type:** Company/industry and recruitment — primary employer vacancy.
-- **Important limitations:** Does not describe the method in detail, supply headcount, quantify production, or establish national manual share. Live vacancies can change or expire. Accessed 18 August 2026.
+- **Full title:** “Careers Locations” (Regional Roles)
+- **Organisation/publisher:** Talley’s Limited
+- **Publication date:** Undated current page
+- **URLs:** [Stable regional-roles page](https://www.talleys.co.nz/careers/locations); [supplementary 2026 Blenheim vacancy](https://talleys.readycareers.io/job/seafood-processor-blenheim/blenheim/180)
+- **Exact claims supported:** The stable page describes Blenheim half-shell processing as partially steaming mussels open and removing one shell, and lists mussel openers and packers among roles at both Blenheim and Motueka. The supplementary vacancy recruited mussel openers for the 2026 Blenheim half-shell season.
+- **Evidentiary role:** Stable first-party evidence that opener roles remain part of Talley’s processing operations; the dated vacancy provides supplementary current recruitment evidence.
+- **Type:** Company/industry — primary company careers page and employer vacancy.
+- **Important limitations:** Neither page supplies opener headcount, production by method or national manual share. The stable page is undated, and the supplementary vacancy can change or expire. Accessed 18 August 2026.
 
-### S7 — Current Sanford task and wage-range anchor
+### S7 — Current Sanford task and contextual pay evidence
 
 - **Full title:** “Factory Processing Worker”
 - **Organisation/publisher:** Sanford Limited recruitment copy hosted by Trade Me Jobs
 - **Publication date:** 2026 listing; no stable publication date displayed
 - **URL:** <https://www.trademe.co.nz/a/jobs/manufacturing-operations/process-assembly/marlborough/marlborough/full-time/listing/5922292336>
 - **Exact claims supported:** The Havelock processing-team advertisement covered a 45-hour week; listed starting rates of NZ$24.75–30.00 depending on role; and described a mussel opener as opening mussels while minimising waste and maintaining product integrity. Other listed roles included grading, packing, utilities and logistics.
-- **Evidentiary role:** Recent evidence of worker-performed opening and the current nominal wage-range anchor.
+- **Evidentiary role:** Recent evidence of worker-performed opening at a major New Zealand processor and contextual evidence that contemporary factory-processing pay is broadly consistent in order of magnitude with the calculation anchors. It is not a core calculation input.
 - **Type:** Media/recruitment/contextual — employer-authored copy on recruitment platforms.
-- **Important limitations:** The visible copy does not explicitly state that the NZ$24.75–30.00 range is hourly and does not allocate a rate to openers. Treating the endpoints as hourly in the model is an explicit assumption, not a verbatim source fact. The range spans several roles and is not a representative opener-wage distribution. Accessed 18 August 2026.
+- **Important limitations:** The visible copy does not explicitly state that the NZ$24.75–30.00 range is hourly and does not allocate a rate to openers. The range spans several roles and is not a representative opener-wage distribution. It is therefore not applied as an hourly input in the economic model. Accessed 18 August 2026.
 
 ### S8 — Current Ōpōtiki facility and shucking context
 
@@ -112,7 +112,7 @@ Recruitment, company and patent sources are not treated as independent validatio
 - **Publication date:** October 2021
 - **URL:** <https://www.mpi.govt.nz/dmsdocument/48583/direct>
 - **Exact claims supported:** The inquiry reported that one Greenshell mussel processor paid factory staff NZ$25.50–30.00 per hour and that mussel openers were paid piece rates.
-- **Evidentiary role:** Historical reasonableness cross-check for the explicit hourly treatment of the 2026 recruitment range; not a direct input replacing S7.
+- **Evidentiary role:** Historical contextual cross-check for the order of magnitude of seafood-processing pay; not a calculation input.
 - **Type:** Primary/official — government inquiry report based on sector evidence.
 - **Important limitations:** Describes one processor and 2021 evidence; not current, not a national distribution and not necessarily opener earnings. It cannot supply a present manual share.
 
@@ -148,19 +148,19 @@ Recruitment, company and patent sources are not treated as independent validatio
 - **Publication dates:** NZ priority 16 January 2007; WO2008/088229 A1 published 24 July 2008; US8,109,810 B2 granted 7 February 2012
 - **URLs:** [WIPO-family record](https://patents.google.com/patent/WO2008088229A1/en); [searchable US grant](https://patents.google.com/patent/US8109810B2/en); [official US patent PDF](https://patentimages.storage.googleapis.com/72/53/08/9a6d6ea30e9262/US8109810.pdf)
 - **Exact claims supported:** Discloses singulation and visual orientation; opposed cups contacting shell valves; vacuum gripping and gaping; knife insertion and adductor cutting; coordinated shell separation around the hinge; product/waste routing; and explicit exception states including orientation uncertainty, no vacuum, blockage, incomplete hinge break, knife knock-out, timeouts, jams and communication faults.
-- **Evidentiary role:** Primary mechanical evidence for the relational manipulation structure and a task-specific runtime-fault taxonomy.
+- **Evidentiary role:** Primary mechanical evidence for the relational manipulation structure and the operational relevance of runtime fault states.
 - **Type:** Primary/official patent record and company intellectual property.
 - **Important limitations:** A patent establishes disclosure and claims, not measured reliability, commercial performance or freedom to operate. The apparatus is specialised conveyor/PLC/pneumatic machinery, not a general-purpose bimanual robot. Its sensing and rules are not learned failure detection.
 
-### S13 — Video analysis of skilled mussel opening
+### S13 — First-party account of video analysis of skilled mussel opening
 
-- **Full title:** “From Malaysian TV to mussel factory operations manager”
-- **Organisation/publisher:** Marine Farming Association, MFA Newsletter
-- **Publication date:** October 2022
-- **URLs:** [Web version](https://www.marinefarming.co.nz/nl_armi-chia/); [newsletter PDF](https://www.marinefarming.co.nz/site_files/24792/upload_files/blog/MFA-NLOctober2022Final.pdf?dl=1)
-- **Exact claims supported:** A Talley’s project filmed hundreds of mussel openers, analysed techniques at approximately one-tenth normal speed, selected a technique described by the team as best and safest, broke it into six steps and compared staff footage for improvement; the work had productivity and injury-prevention aims.
+- **Full title:** “Endless opportunities at Talley’s”
+- **Organisation/publisher:** Talley’s Limited
+- **Publication date:** 19 August 2022
+- **URLs:** [Talley’s first-party page](https://www.talleys.co.nz/news/endless-opportunities-at-talleys); [Marine Farming Association corroboration](https://www.marinefarming.co.nz/nl_armi-chia/); [MFA newsletter PDF](https://www.marinefarming.co.nz/site_files/24792/upload_files/blog/MFA-NLOctober2022Final.pdf?dl=1)
+- **Exact claims supported:** Talley’s reports that a productivity and safety project filmed hundreds of mussel openers, analysed their techniques in slow motion at approximately one-tenth normal speed, broke a selected technique into six steps, and played staff footage alongside footage of workers using that technique to support improvement. The Marine Farming Association profile corroborates the account.
 - **Evidentiary role:** Establishes that task-relevant human manipulation knowledge has existed in visual form and has been analysed for workforce purposes in this sector.
-- **Type:** Company/industry profile published by an industry association.
+- **Type:** Company/industry — primary company account, corroborated by an industry-association profile.
 - **Important limitations:** Not peer-reviewed; no protocol, sample frame, quantitative outcome or independent evaluation is provided. It does not establish footage availability, access, consent for research reuse, suitable camera views, labels, direct robot-trainability or a partnership with the RDF project.
 
 ## Biological variability sources
@@ -271,6 +271,17 @@ Recruitment, company and patent sources are not treated as independent validatio
 - **Evidentiary role:** Corroborates that New Zealand half-shell processing contains both specialised automation and manipulation-intensive work without supplying a national share.
 - **Type:** Primary/official commissioned research based on industry interviews.
 - **Important limitations:** Interview and modelling study, not a census or plant-level audit. It cannot quantify current manual tonnes, occupation counts, failure rates or national expenditure.
+
+### S23 — Official 2026 adult minimum wage
+
+- **Full title:** “Minimum wage rates and types” and “Minimum wage is increasing on 1 April 2026”
+- **Organisation/publisher:** Employment New Zealand, Ministry of Business, Innovation and Employment
+- **Publication date:** Rate effective 1 April 2026; update published 9 March 2026
+- **URLs:** [Official rates page](https://www.employment.govt.nz/pay-and-hours/pay-and-wages/minimum-wage/minimum-wage-rates-and-types); [dated official update](https://www.employment.govt.nz/news-and-updates/minimum-wage-is-increasing-on-1-april-2026)
+- **Exact claims supported:** The New Zealand adult minimum wage is NZ$23.95 per hour from 1 April 2026.
+- **Evidentiary role:** Supplies the lower direct-wage input as an externally sourced statutory wage floor.
+- **Type:** Primary/official — New Zealand Government employment guidance.
+- **Important limitations:** A statutory floor is not a typical mussel-opener wage, a national opener average or a complete employment-cost measure. It excludes employer on-costs and does not describe piece-rate earnings.
 
 ## Evidence-boundary summary
 

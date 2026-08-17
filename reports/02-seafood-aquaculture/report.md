@@ -13,16 +13,17 @@ The economic analysis is a transparent labour-equivalent scenario, not a forecas
 
 - a rounded production basis of 90,000 greenweight tonnes and approximately 1.78 billion market-ready adult mussels per year from peer-reviewed retrospective analysis;
 - a 2023 Talley’s recruitment estimate of 11,000 mussels during an 8.5-hour opener day;
-- a 2026 Sanford factory-processing advertisement showing starting rates of NZ$24.75–30.00 depending on role; and
+- the official 2026 adult minimum wage of NZ$23.95 per hour as a transparent lower direct-wage anchor;
+- a conservative NZ$28.00-per-hour opener-specific comparison benchmark, where the 2023 Talley’s recruitment source reported estimated actual earnings of over NZ$28 per hour; and
 - a 30% **historically anchored manual-addressable scenario**, based on Talley’s 2022 statement that it processed about 30% of the national harvest and that raw mussels in the described operation were hand-opened.
 
-The 30% is not an estimate of the current national manual-processing share. Applying it as a scenario produces approximately 27,000 tonnes, 412,636 opener-equivalent hours and **NZ$10.2–12.4 million per year of modelled opener-equivalent labour activity**. This is not observed national expenditure. Structural sensitivities at 50% and 70% produce approximately NZ$17.0–20.6 million and NZ$23.8–28.9 million respectively; those shares are assumptions, not observed industry shares.
+The 30% is not an estimate of the current national manual-processing share. Applying it as a scenario produces approximately 27,000 tonnes, 412,636 opener-equivalent hours and **NZ$9.9–11.6 million per year of modelled opener-equivalent labour activity**. This is not observed national expenditure. Structural sensitivities at 50% and 70% produce approximately NZ$16.5–19.3 million and NZ$23.1–27.0 million respectively; those shares are assumptions, not observed industry shares.
 
-Applying an illustrative 50% reduction to the central 30% base gives **NZ$5.1–6.2 million per year arithmetically**. This is not predicted savings, an expected project return, a claimed effect size or an RDF deliverable. It shows only the scale of a possible downstream benefit if later research, field validation, food-safe integration, operational validation and adoption were to make half of the modelled burden addressable.
+Applying an illustrative 50% reduction to the central 30% base gives **NZ$4.9–5.8 million per year arithmetically**. This is not predicted savings, an expected project return, a claimed effect size or an RDF deliverable. It shows only the scale of a possible downstream benefit if later research, field validation, food-safe integration, operational validation and adoption were to make half of the modelled burden addressable.
 
 The evidence supports three research connections:
 
-1. biological variation makes processing a credible context for investigating continual adaptation;
+1. biological variation makes processing a credible context for investigating continual learning;
 2. New Zealand industry has analysed skilled opening practice using slow-motion worker video, establishing a human-video-to-manipulation knowledge pathway; and
 3. the relational structure and documented fault states of automatic opening make runtime failure detection the strongest conceptual connection.
 
@@ -66,7 +67,7 @@ They do **not** reveal how mussels were opened. Product weight is not greenweigh
 
 Current and recent evidence establishes occupation and task existence without establishing national task share:
 
-- Talley’s recruited mussel openers for its Blenheim half-shell factory for the 2026 season and describes opener roles as part of its current processing operations [S6].
+- Talley’s stable regional-roles page describes Blenheim half-shell processing as partially steaming mussels open and removing one shell, and lists mussel openers and packers among roles at both Blenheim and Motueka [S6].
 - A 2026 Sanford Havelock factory-processing advertisement included a mussel-opener role: opening mussels while minimising waste and maintaining product integrity [S7].
 - Open Ocean’s current description of the Whakatōhea Mussels processing facility in Ōpōtiki lists shucking among its functions and identifies frozen meat and half-shell products [S8].
 
@@ -106,7 +107,7 @@ Together, these studies support the restrained inference that biological product
 
 ### 4.4 Human manipulation knowledge in video
 
-A 2022 Marine Farming Association profile reports that a Talley’s project filmed hundreds of mussel openers, reviewed techniques at approximately one-tenth normal speed, decomposed a selected technique into six steps and compared worker footage for productivity and injury-prevention training [S13].
+Talley’s first-party account of a 2018 operational project reports that hundreds of mussel openers were filmed, techniques were analysed at approximately one-tenth normal speed, a selected technique was broken into six steps, and worker footage was used to support productivity and safety improvement. A Marine Farming Association profile corroborates the account [S13].
 
 This establishes a credible **human-video-to-manipulation knowledge pathway**: task-relevant human opening practice has existed in visual form and has been analysed operationally in this sector. The source does not establish that the footage remains available, can be shared, has the necessary research consent or labels, or can directly train the proposed model. This project has no claimed access to the footage and no claimed partnership with Talley’s or another processor.
 
@@ -118,7 +119,9 @@ This establishes a credible **human-video-to-manipulation knowledge pathway**: t
 | Talley’s 2022 30% and hand-opening statement | Historical company evidence | Empirical anchor for a 30% scenario | Current national manual share or a lower bound |
 | Current/recent opener recruitment and shucking descriptions | Company/recruitment evidence | Continued existence of worker-performed opening/shucking | National employment, task share or expenditure |
 | 11,000 mussels in an 8.5-hour day | 2023 employer recruitment estimate | A transparent human-productivity input | A national mean or independent time-and-motion benchmark |
-| NZ$24.75–30 starting range | 2026 multi-role recruitment evidence | A current nominal factory-processing wage-range anchor | An opener-specific or nationally representative wage distribution |
+| NZ$23.95/hour adult minimum wage | Externally sourced fact — statutory wage floor | A transparent lower direct-wage anchor | A typical mussel-opener wage |
+| Over NZ$28/hour opener estimate; NZ$28/hour used | Externally sourced employer recruitment estimate / conservative modelling benchmark | An opener-specific comparison point for the scenario | An upper bound or national average |
+| Sanford multi-role starting range | 2026 recruitment evidence | Contextual order-of-magnitude consistency and current task existence | A core calculation input or opener-specific wage distribution |
 | 30%, 50% and 70% addressable shares | Modelling scenario and sensitivities | Structural scale comparison | Observed present-day industry shares |
 | 50% reduction | Illustrative modelling assumption | Arithmetic illustration | Demonstrated robotic effect or predicted savings |
 | 2024–2025 frozen product mix | Official industry export statistics | Materiality of opening-dependent product forms | Processing method or manual share |
@@ -186,11 +189,15 @@ The 11,000/8.5-hour input is a Talley’s recruitment estimate from a specific 2
 
 ### 7.3 Wage-equivalent activity per tonne
 
-The 2026 Sanford advertisement reports starting rates of NZ$24.75–30.00 depending on role, alongside a 45-hour week, but does not explicitly print the unit or allocate rates to openers [S7]. The model transparently treats this range as hourly. That interpretation is cross-checked against an MPI workforce inquiry that reported one Greenshell processor paying factory staff NZ$25.50–30.00 per hour in 2021, while noting that openers used piece rates [S9].
+The lower input is the official 2026 New Zealand adult minimum wage of NZ$23.95 per hour, effective from 1 April 2026 [S23]. It is a transparent statutory direct-wage floor, not a typical mussel-opener wage.
+
+For the higher comparison, the 2023 Talley’s recruitment source reports contract piece rates and estimated actual earnings of **over NZ$28 per hour** for the paired 11,000-mussel, 8.5-hour day [S5]. The model uses exactly NZ$28.00 per hour as a conservative opener-specific point benchmark. It is not an upper wage bound or a national average.
+
+The 2026 Sanford recruitment range and the older MPI workforce inquiry are retained only as contextual order-of-magnitude cross-checks [S7, S9]. Neither is a core calculation input.
 
 ```text
-15.28283 hours/tonne × NZ$24.75/hour = NZ$378.25/tonne
-15.28283 hours/tonne × NZ$30.00/hour = NZ$458.48/tonne
+15.28283 hours/tonne × NZ$23.95/hour = NZ$366.02/tonne
+15.28283 hours/tonne × NZ$28.00/hour = NZ$427.92/tonne
 ```
 
 This is a direct wage-equivalent anchor. It excludes employer on-costs and all capital, integration and operating costs of automation.
@@ -200,18 +207,18 @@ This is a direct wage-equivalent anchor. It excludes employer on-costs and all c
 ```text
 90,000 tonnes × 30% = 27,000 tonnes
 
-27,000 tonnes × NZ$378.25–458.48/tonne
-= NZ$10,212,750–12,379,091/year
-≈ NZ$10.2–12.4 million/year
+27,000 tonnes × NZ$366.023737–427.919192/tonne
+= NZ$9,882,640.91–11,553,818.18/year
+≈ NZ$9.9–11.6 million/year
 ```
 
 ## 8. Results and Structural Sensitivity
 
 | Manual-addressable share | Classification | Tonnes | Opener-equivalent hours | Wage-equivalent activity |
 | ---: | --- | ---: | ---: | ---: |
-| 30% | Historically anchored scenario | 27,000 | 412,636 | NZ$10.2–12.4m/year |
-| 50% | Structural sensitivity only | 45,000 | 687,727 | NZ$17.0–20.6m/year |
-| 70% | Structural sensitivity only | 63,000 | 962,818 | NZ$23.8–28.9m/year |
+| 30% | Historically anchored scenario | 27,000 | 412,636 | NZ$9.9–11.6m/year |
+| 50% | Structural sensitivity only | 45,000 | 687,727 | NZ$16.5–19.3m/year |
+| 70% | Structural sensitivity only | 63,000 | 962,818 | NZ$23.1–27.0m/year |
 
 The 50% and 70% addressable shares are not observed industry shares. A 100% manual-equivalent ceiling is shown only in the calculation audit and is not a headline result.
 
@@ -220,9 +227,9 @@ The 50% and 70% addressable shares are not observed industry shares. A 100% manu
 For comparison with the kiwifruit economic scenario, the report applies an illustrative 50% reduction to the central 30% activity base:
 
 ```text
-50% × NZ$10.213–12.379 million/year
-= NZ$5.106–6.190 million/year
-≈ NZ$5.1–6.2 million/year
+50% × NZ$9.883–11.554 million/year
+= NZ$4.941–5.777 million/year
+≈ NZ$4.9–5.8 million/year
 ```
 
 The 50% is an assumption, not a measured or expected robotic productivity improvement. The result is not predicted savings, expected project return, a claimed effect size, worker displacement or an RDF deliverable. It illustrates the scale of potential downstream benefit only if later validation and adoption make half of the modelled burden genuinely addressable.
@@ -231,7 +238,7 @@ The 50% is an assumption, not a measured or expected robotic productivity improv
 
 The central result can support the following bounded interpretation:
 
-> A historically anchored 30% manual-addressable scenario corresponds to approximately NZ$10.2–12.4 million per year of opener-equivalent labour activity under the stated count, worker-day and wage inputs. A purely illustrative 50% reduction would equal approximately NZ$5.1–6.2 million per year arithmetically.
+> A historically anchored 30% manual-addressable scenario corresponds to approximately NZ$9.9–11.6 million per year of modelled opener-equivalent labour activity under the stated count, worker-day and wage inputs. A purely illustrative 50% reduction would equal approximately NZ$4.9–5.8 million per year arithmetically.
 
 It cannot support statements that New Zealand currently spends this amount on opening, that 30% of mussels are manually opened, that a robot can perform half the work, or that the RDF project will create the illustrative benefit.
 
@@ -255,7 +262,7 @@ It does not establish access, permission, suitable views, robot-action labels, d
 
 This is the strongest conceptual seafood connection. Successful opening depends on relations among orientation, opposed shell contact, gap creation, knife insertion, cutting, hinge separation and routing. The automatic-opener patent documents concrete runtime exceptions such as orientation uncertainty, loss of vacuum, blockage, incomplete hinge breaking, knife knock-out, timeouts and jams [S12].
 
-These states can inform a task-specific failure taxonomy and evaluation design. They are not evidence that the proposed detector works in seafood processing, that the patent’s rule-based logic is learned detection, or that the proposed detector can be retrofitted directly to a commercial opening line.
+These states illustrate the operational relevance of runtime failure detection in this task family. They are not evidence that the proposed detector works in seafood processing, that the patent’s rule-based logic is learned detection, or that the proposed detector can be retrofitted directly to a commercial opening line.
 
 ## 11. Translation and Pathway to Impact
 
@@ -263,9 +270,9 @@ The evidence supports a conditional results chain:
 
 ```text
 RDF research outputs
-  continual-adaptation methods
+  continual learning methods
   human-video transfer methods
-  bimanual failure definition, dataset and detection methods
+  bimanual failure definition, dataset and runtime failure-detection methods
   hardware evidence, publications and benchmark assets
 ↓
 subsequent seafood-task validation
@@ -326,7 +333,7 @@ The relative value of flexible bimanual systems compared with purpose-built mach
 2. The current national manual-versus-automated processing share is not publicly known from the reviewed evidence.
 3. The 90,000-tonne and 1.78-billion-adult quantities are rounded retrospective estimates. The conversion to 19,777.78 mussels per tonne is therefore an average, not a constant biological conversion.
 4. The 11,000-mussel productivity input comes from a 2023 Talley’s recruitment estimate for an 8.5-hour day. It is not a peer-reviewed time-and-motion study, a national mean or a distribution across workers, products and conditions. Treating all 8.5 hours as wage-paid opener-equivalent time is a modelling assumption.
-5. The 2026 NZ$24.75–30.00 starting range covered several Sanford factory roles, did not allocate rates to openers and did not explicitly print the time unit. Treating it as hourly is a model assumption cross-checked against earlier explicit hourly evidence. Wage data are a direct-wage anchor, not a complete employment-cost model.
+5. The official 2026 adult minimum wage is a statutory floor, not a typical mussel-opener wage. The Talley’s source reports estimated actual earnings of over NZ$28 per hour; using exactly NZ$28 per hour is a conservative opener-specific modelling benchmark, not an upper bound or national average. Wage data are direct-wage anchors, not a complete employment-cost model. Sanford’s multi-role range is contextual only and is not used in the calculation.
 6. Product-mix statistics report finished export product weight and value. They do not reveal processing method and cannot be converted directly into greenweight harvest share because yields differ among product forms.
 7. Addressable labour-equivalent activity is a modelled activity base, not observed national expenditure, achievable robotic savings or project return.
 8. No robotic productivity delta, opener-hour reduction, yield effect, quality effect or supervision effect has been established.
@@ -346,16 +353,16 @@ The evidence supports selective statements such as:
 - Mussel opening provides a mechanically relevant analogue for coordinated relational manipulation involving opposed contact, gaping, cutting and separation.
 - Peer-reviewed evidence of biological variation makes the sector a credible context for research on adaptable manipulation, without proving a current failure mechanism.
 - A New Zealand processor has reported using slow-motion video of skilled openers to analyse and teach a six-step technique, establishing a human-video-to-manipulation knowledge pathway.
-- A historically anchored 30% scenario corresponds to approximately NZ$10.2–12.4 million per year of modelled opener-equivalent labour activity under explicit assumptions.
-- An illustrative 50% reduction of that modelled base equals approximately NZ$5.1–6.2 million per year arithmetically, subject to subsequent validation, integration and adoption.
+- A historically anchored 30% scenario corresponds to approximately NZ$9.9–11.6 million per year of modelled opener-equivalent labour activity under explicit assumptions.
+- An illustrative 50% reduction of that modelled base equals approximately NZ$4.9–5.8 million per year arithmetically, subject to subsequent validation, integration and adoption.
 - Existing specialised automation validates the production relevance of the task while leaving open research questions about flexibility, adaptation and runtime reliability.
 - Later seafood translation could contribute to productivity, workforce capacity, advanced processing capability and sector resilience if the required validation and adoption steps succeed.
 
 The evidence does not support claims of:
 
 - a current 30% national manual-opening share;
-- observed national manual-opening expenditure of NZ$10.2–12.4 million;
-- predicted savings or project return of NZ$5.1–6.2 million;
+- observed national manual-opening expenditure of NZ$9.9–11.6 million;
+- predicted savings or project return of NZ$4.9–5.8 million;
 - field validation, deployment readiness or direct retrofit;
 - current access to worker video or a processor partnership;
 - worker replacement, guaranteed productivity or realised cost saving;

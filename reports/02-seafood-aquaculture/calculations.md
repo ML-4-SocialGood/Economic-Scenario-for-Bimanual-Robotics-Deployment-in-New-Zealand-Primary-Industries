@@ -26,9 +26,9 @@ Source identifiers refer to [sources.md](sources.md).
 | Human opening productivity estimate | 11,000 | mussels/worker-day | Externally sourced fact — employer recruitment estimate | [S5] | Converts mussel count to opener-days |
 | Worker-day duration paired with that estimate | 8.5 | hours/worker-day | Externally sourced fact — employer recruitment estimate | [S5] | Converts opener-days to opener-hours |
 | Treatment of worker-day duration | Full 8.5 hours treated as wage-paid opener-equivalent time | hours/worker-day | Modelling assumption | [S5] provides the day length only | Permits application of an hourly wage anchor |
-| Advertised starting-rate range | 24.75–30.00 | NZ dollars; advertisement does not explicitly state time unit | Externally sourced fact — current multi-role recruitment range | [S7] | Current nominal wage-range anchor |
-| Hourly application of lower advertised rate | 24.75 | NZ$/hour | Modelling assumption | [S7], cross-check [S9] | Lower direct-wage-equivalent input |
-| Hourly application of upper advertised rate | 30.00 | NZ$/hour | Modelling assumption | [S7], cross-check [S9] | Upper direct-wage-equivalent input |
+| Adult minimum wage from 1 April 2026 | 23.95 | NZ$/hour | Externally sourced fact — statutory wage floor | [S23] | Lower direct-wage-equivalent input |
+| Talley’s estimated actual opener earnings | over 28.00 | NZ$/hour | Externally sourced fact — employer recruitment estimate | [S5] | Establishes an opener-specific comparison above NZ$28/hour |
+| Conservative opener-specific comparison benchmark | 28.00 | NZ$/hour | Externally sourced employer recruitment estimate / conservative modelling benchmark | [S5] | Higher direct-wage-equivalent input; exact value used conservatively against a source stating “over” NZ$28/hour |
 | Historical Talley’s processing share | about 30% | share of national harvest reported in 2022 | Externally sourced historical company fact | [S4] | Empirical anchor for the central scenario |
 | Historical operation described as hand-opening raw mussels | Yes | operating description reported in 2022 | Externally sourced historical company fact | [S4] | Establishes why the historical 30% can anchor a manual-addressable scenario |
 | Central manual-addressable share | 30% | share of rounded production basis | Modelling assumption — historically anchored scenario | [S4] | Headline addressable-activity case |
@@ -40,7 +40,9 @@ Source identifiers refer to [sources.md](sources.md).
 
 - The 90,000-tonne and 1.78-billion-adult inputs are mutually consistent rounded estimates from the same peer-reviewed source. They are not exact current-year observations.
 - The 11,000/8.5-hour productivity input is a 2023 Talley’s recruitment estimate, not a peer-reviewed time-and-motion benchmark or national mean. The model treats the full 8.5 hours as wage-paid opener-equivalent time; the source does not separate breaks or non-opening activity.
-- The 2026 Sanford advertisement states NZ$24.75–30.00 depending on role and describes a 45-hour week, but it neither prints “per hour” beside the range nor assigns rates to mussel openers. Applying the two endpoints as hourly values is therefore explicit modelling treatment, not a verbatim source fact. MPI’s 2021 workforce inquiry reported NZ$25.50–30.00 per hour for factory staff at one Greenshell processor, with openers on piece rates, and provides a historical reasonableness cross-check [S9].
+- The official 2026 adult minimum wage is a transparent statutory lower direct-wage anchor, not a typical mussel-opener wage [S23].
+- The Talley’s recruitment source states estimated actual earnings of over NZ$28 per hour. Using exactly NZ$28.00 per hour is a conservative opener-specific point benchmark, not an upper wage bound or national average [S5].
+- Sanford’s 2026 multi-role starting range and MPI’s 2021 inquiry evidence are retained as contextual order-of-magnitude cross-checks only. They are not calculation inputs [S7, S9].
 - The 30% central case is historically anchored. It is not a current national manual share, an observed 2026 industry share or a proven lower bound.
 - The 50% and 70% shares and the 50% reduction have no claimed observational status.
 
@@ -100,18 +102,18 @@ Equivalent hourly opening-rate cross-check:
 Lower endpoint:
 
 ```text
-15.282828283 hours/tonne × NZ$24.75/hour
-= NZ$378.25/tonne
+15.282828283 hours/tonne × NZ$23.95/hour
+= NZ$366.023737/tonne
 ```
 
-Upper endpoint:
+Higher comparison point:
 
 ```text
-15.282828283 hours/tonne × NZ$30.00/hour
-= NZ$458.484848/tonne
+15.282828283 hours/tonne × NZ$28.00/hour
+= NZ$427.919192/tonne
 ```
 
-Reported range: **NZ$378.25–458.48 per greenweight tonne**.
+Reported range: **NZ$366.02–427.92 per greenweight tonne**.
 
 This is a direct wage-equivalent activity estimate. It does not include employer on-costs, capital, maintenance, energy, supervision, sanitation, downtime, integration, remaining labour or deployment costs.
 
@@ -124,16 +126,16 @@ addressable tonnes = 90,000 tonnes × modelled share
 addressable mussels = 1.78 billion mussels × modelled share
 opener-days = addressable tonnes × 1.797979798 days/tonne
 opener-hours = addressable tonnes × 15.282828283 hours/tonne
-lower activity = opener-hours × NZ$24.75/hour
-upper activity = opener-hours × NZ$30.00/hour
+lower activity = opener-hours × NZ$23.95/hour
+higher comparison activity = opener-hours × NZ$28.00/hour
 ```
 
-| Share | Classification | Tonnes | Mussels | Opener-days | Opener-hours | Lower activity | Upper activity |
+| Share | Classification | Tonnes | Mussels | Opener-days | Opener-hours | Lower-anchor activity | Higher-comparison activity |
 | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 30% | Historically anchored scenario | 27,000 | 534,000,000 | 48,545.45 | 412,636.36 | NZ$10,212,750.00 | NZ$12,379,090.91 |
-| 50% | Structural sensitivity only | 45,000 | 890,000,000 | 80,909.09 | 687,727.27 | NZ$17,021,250.00 | NZ$20,631,818.18 |
-| 70% | Structural sensitivity only | 63,000 | 1,246,000,000 | 113,272.73 | 962,818.18 | NZ$23,829,750.00 | NZ$28,884,545.45 |
-| 100% | Structural ceiling; audit only | 90,000 | 1,780,000,000 | 161,818.18 | 1,375,454.55 | NZ$34,042,500.00 | NZ$41,263,636.36 |
+| 30% | Historically anchored scenario | 27,000 | 534,000,000 | 48,545.45 | 412,636.36 | NZ$9,882,640.91 | NZ$11,553,818.18 |
+| 50% | Structural sensitivity only | 45,000 | 890,000,000 | 80,909.09 | 687,727.27 | NZ$16,471,068.18 | NZ$19,256,363.64 |
+| 70% | Structural sensitivity only | 63,000 | 1,246,000,000 | 113,272.73 | 962,818.18 | NZ$23,059,495.45 | NZ$26,958,909.09 |
+| 100% | Structural ceiling; audit only | 90,000 | 1,780,000,000 | 161,818.18 | 1,375,454.55 | NZ$32,942,136.36 | NZ$38,512,727.27 |
 
 ### 4.1 Central 30% historically anchored scenario
 
@@ -154,36 +156,36 @@ upper activity = opener-hours × NZ$30.00/hour
 Lower endpoint:
 
 ```text
-412,636.363636 hours × NZ$24.75/hour
-= NZ$10,212,750.00/year
+412,636.363636 hours × NZ$23.95/hour
+= NZ$9,882,640.91/year
 ```
 
-Upper endpoint:
+Higher comparison point:
 
 ```text
-412,636.363636 hours × NZ$30.00/hour
-= NZ$12,379,090.91/year
+412,636.363636 hours × NZ$28.00/hour
+= NZ$11,553,818.18/year
 ```
 
-Headline rounded range: **NZ$10.2–12.4 million per year of opener-equivalent labour activity**.
+Headline rounded range: **NZ$9.9–11.6 million per year of opener-equivalent labour activity**.
 
-The range reflects only the lower and upper wage inputs. It is not a confidence interval and not observed national expenditure.
+The range reflects only the statutory lower anchor and the conservative opener-specific comparison point. The comparison point is not an upper wage bound; the resulting range is not a confidence interval and not observed national expenditure.
 
 ### 4.2 Structural sensitivity summary
 
 ```text
-30% historically anchored scenario  = NZ$10.213–12.379 million/year
-50% structural sensitivity          = NZ$17.021–20.632 million/year
-70% structural sensitivity          = NZ$23.830–28.885 million/year
-100% audit-only ceiling              = NZ$34.043–41.264 million/year
+30% historically anchored scenario  = NZ$9.883–11.554 million/year
+50% structural sensitivity          = NZ$16.471–19.256 million/year
+70% structural sensitivity          = NZ$23.059–26.959 million/year
+100% audit-only ceiling              = NZ$32.942–38.513 million/year
 ```
 
 Report-level rounding:
 
-- 30%: **NZ$10.2–12.4 million/year**;
-- 50%: **NZ$17.0–20.6 million/year**;
-- 70%: **NZ$23.8–28.9 million/year**; and
-- 100% audit-only ceiling: **NZ$34.0–41.3 million/year**.
+- 30%: **NZ$9.9–11.6 million/year**;
+- 50%: **NZ$16.5–19.3 million/year**;
+- 70%: **NZ$23.1–27.0 million/year**; and
+- 100% audit-only ceiling: **NZ$32.9–38.5 million/year**.
 
 The 50%, 70% and 100% cases are structural assumptions, not observed shares.
 
@@ -194,15 +196,15 @@ The illustrative reduction is applied only after calculating the central activit
 Lower endpoint:
 
 ```text
-NZ$10,212,750.00 × 50%
-= NZ$5,106,375.00/year
+NZ$9,882,640.909091 × 50%
+= NZ$4,941,320.454545/year
 ```
 
-Upper endpoint:
+Higher comparison point:
 
 ```text
-NZ$12,379,090.91 × 50%
-= NZ$6,189,545.45/year
+NZ$11,553,818.181818 × 50%
+= NZ$5,776,909.090909/year
 ```
 
 Equivalent hour reduction:
@@ -212,7 +214,7 @@ Equivalent hour reduction:
 = 206,318.181818 opener-equivalent hours
 ```
 
-Headline rounded arithmetic result: **NZ$5.1–6.2 million/year**.
+Headline rounded arithmetic result: **NZ$4.9–5.8 million/year**.
 
 This is not predicted savings, an expected project return, a demonstrated effect size, worker displacement or an RDF deliverable. It is an illustrative arithmetic scenario conditional on later validation, integration and adoption.
 
