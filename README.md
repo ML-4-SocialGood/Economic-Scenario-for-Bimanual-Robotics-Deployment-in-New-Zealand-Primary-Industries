@@ -2,38 +2,45 @@
 
 ## Purpose
 
-This repository gathers auditable evidence relevant to application contexts, economic scenarios, research translation, pathways to impact, and evidence boundaries and limitations for bimanual robotics in Aotearoa New Zealand.
+This repository provides reusable, auditable evidence concerning representative application contexts, quantitative scenarios where appropriate, research translation, pathways to impact, and evidence boundaries and limitations for bimanual robotics in Aotearoa New Zealand.
 
-The repository was initially developed alongside the University of Auckland 2026 Research Development Fund proposal, but the reports are maintained as standalone evidence resources for future research, translation and funding development.
+The repository was initially developed alongside the University of Auckland 2026 Research Development Fund (RDF) proposal, but its reports are maintained as standalone evidence resources for future research, translation and funding development. The tracks use different evidence structures; not every report is an economic model.
 
-Each report track is self-contained and maintains its own source register. Reports involving modelling or calculation also maintain their own calculation record. The tracks may use different forms of evidence and do not all provide quantitative economic estimates.
+## Audited report tracks
 
-## Report tracks
+| Track | Role | Status | Evidence files |
+| --- | --- | --- | --- |
+| Kiwifruit economic scenario | Supervision and adaptation economic scenario in a representative New Zealand primary-industry setting | Audited Version 1 — frozen | [Report](reports/01-kiwifruit-economic-scenario/report.md) · [Sources](reports/01-kiwifruit-economic-scenario/sources.md) · [Calculations](reports/01-kiwifruit-economic-scenario/calculations.md) |
+| Greenshell™ mussel processing | Representative post-harvest manipulation context with a historically anchored labour-equivalent economic scenario | Audited Version 1 — frozen | [Report](reports/02-seafood-aquaculture/report.md) · [Sources](reports/02-seafood-aquaculture/sources.md) · [Calculations](reports/02-seafood-aquaculture/calculations.md) |
+| Older-person assistance / elderly care | Non-monetised public-good pathway focused on ageing in place, independence, care capacity and trustworthy human-facing assistance | Audited Version 1 — frozen | [Report](reports/03-elderly-care/report.md) · [Sources](reports/03-elderly-care/sources.md) |
 
-### 1. Kiwifruit economic scenario
+The absence of `calculations.md` from the elderly-care track is intentional. That report contains quantified public-good context but no monetised robotics model.
 
-Existing audited quantitative scenario for supervision and adaptation burdens in a representative New Zealand primary-industry setting.
+## Evidence discipline
 
-**Status:** Audited Version 1.
+Repository work distinguishes:
 
-[Open the kiwifruit economic scenario](reports/01-kiwifruit-economic-scenario/)
+1. externally sourced evidence;
+2. explicit assumptions;
+3. derived calculations;
+4. interpretation or inference; and
+5. downstream translation pathways.
 
-### 2. Seafood and aquaculture
+These categories are not interchangeable:
 
-Planned standalone evidence report examining New Zealand seafood/aquaculture context, biological and seasonal variation, relevant manipulation activities, automation context, and plausible research-to-impact pathways.
+- population or sector scale does not equal robot-addressable demand;
+- contextual evidence does not automatically become a calculation input;
+- a modelled addressable burden does not equal achievable savings; and
+- research outputs do not equal adoption or realised impact.
 
-**Status:** Evidence development not yet started.
+## Current status
 
-[Open the seafood and aquaculture report directory](reports/02-seafood-aquaculture/)
+All three approved evidence tracks have completed Audited Version 1 reports and are frozen. The evidence-development phase for these three tracks is complete. Future changes to substantive evidence, calculations or interpretation require re-audit and versioning.
 
-### 3. Elderly care
+No fourth application track is currently approved. Education / learning-by-teaching remains excluded from scope.
 
-Planned standalone evidence report examining future human-facing robotics translation pathways, reliability and adaptability requirements, relevant New Zealand context, adoption prerequisites, and evidence boundaries.
+## Relationship to proposals
 
-**Status:** Evidence development not yet started.
+The repository can support the University of Auckland 2026 RDF proposal, later research translation and future funding development. Reports remain standalone and may be summarised selectively only within their documented evidence boundaries.
 
-[Open the elderly-care report directory](reports/03-elderly-care/)
-
-## Evidence boundaries
-
-Planned application reports do not constitute claims of field validation, adoption, clinical benefit, economic benefit, or guaranteed impact. Each report must distinguish sourced evidence, explicit assumptions, derived calculations, interpretation, and downstream translation pathways.
+**The evidence base should constrain proposal claims, not the other way around.**

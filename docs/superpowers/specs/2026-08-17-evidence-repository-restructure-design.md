@@ -1,5 +1,9 @@
 # Evidence Repository Restructure Design
 
+> **Historical implementation record — completed 17 August 2026.**
+>
+> This document describes the repository restructuring state before substantive seafood and elderly-care evidence development. It is retained for provenance only and is not current project guidance. For current repository status and operating rules, see [`PROJECT_CONTEXT.md`](../../../PROJECT_CONTEXT.md) and [`AGENTS.md`](../../../AGENTS.md).
+
 ## Purpose
 
 This repository is a reusable, auditable evidence base for bimanual robotics application contexts, economic scenarios, research translation, and pathways to impact in Aotearoa New Zealand. It was initially developed alongside the University of Auckland 2026 Research Development Fund proposal, but its reports are maintained as standalone resources for future research, translation, and funding applications.

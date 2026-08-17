@@ -1,4 +1,6 @@
-# Calculations
+# Kiwifruit Economic Scenario Calculation Audit
+
+**Status:** Audited calculation trail — Version 1
 
 ## Classification
 

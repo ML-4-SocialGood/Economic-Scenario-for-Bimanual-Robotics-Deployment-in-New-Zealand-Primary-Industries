@@ -16,35 +16,56 @@ The current research programme concerns reliable bimanual robot manipulation, ce
 
 The repository was initially created to support the University of Auckland 2026 Research Development Fund proposal.
 
-The current proposal will later be revised separately.
+The evidence reports are now maintained as standalone audited resources. The current evidence base can be used to constrain and support proposal synthesis, particularly Strategic Alignment and pathways to impact. The reports do not exist only to justify the proposal.
 
 Education / learning-by-teaching has been removed from the current proposal direction and should not be assumed to remain part of the research narrative.
 
-## Evidence tracks
+## Current evidence-track state — 18 August 2026
 
 ### Kiwifruit
 
-Audited Version 1 exists. The quantitative supervision/adaptation scenario is complete.
+**Status:** Audited Version 1 — frozen.
 
-### Seafood and aquaculture
+Provides a supervision and adaptation economic scenario in a representative New Zealand primary-industry setting.
 
-Planned. Substantive evidence research has not yet started.
+### Greenshell™ mussel processing
 
-### Elderly care
+**Status:** Audited Version 1 — frozen.
 
-Planned. Substantive evidence research has not yet started.
+Provides a representative bimanual-manipulation context and a historically anchored labour-equivalent economic scenario for post-harvest processing.
+
+### Elderly care / older-person assistance
+
+**Status:** Audited Version 1 — frozen.
+
+Provides a non-monetised public-good pathway centred on ageing in place, independence, care capacity and trustworthy human-facing assistance.
+
+Evidence development for the Audited Version 1 reports in all three approved tracks is complete.
+
+## Cross-report portfolio
+
+The three reports are intentionally complementary:
+
+- **Kiwifruit:** a recurring supervision and adaptation economic pathway.
+- **Greenshell™ mussel processing:** a manipulation-intensive primary-industry labour-equivalent pathway.
+- **Elderly care:** an independence, ageing-in-place, care-capacity and trustworthy human-facing public-good pathway.
+
+The three tracks should not be forced into the same economic framework. In particular, the elderly-care report deliberately contains no monetary robotics impact model.
 
 ## Current workflow
 
-1. Restructure and stabilise this evidence repository.
-2. Return to the RDF proposal and revise Research Excellence, including removal of education framing.
-3. Develop the seafood/aquaculture report.
-4. Develop the elderly-care report.
-5. Use the resulting evidence base to write Strategic Alignment.
-6. Later revise Figure 1 and remaining proposal components.
+1. Maintain the three audited evidence reports as frozen Version 1 records.
+2. Use the evidence base to constrain and support the current RDF proposal.
+3. Revalidate time-sensitive evidence only when a future proposal or explicit re-audit requires it.
+4. Treat later translation, adoption and realised impacts as downstream and conditional.
 
-## Important interpretation principle
+## Important interpretation principles
 
-Research outputs, downstream outcomes and eventual impacts must remain distinct.
+- research outputs ≠ downstream outcomes ≠ eventual impacts;
+- representative context ≠ field validation;
+- addressable scenario ≠ achievable savings; and
+- plausible impact pathway ≠ realised impact.
 
-A plausible pathway to impact does not establish that adoption or impact will occur.
+No fourth report track is currently approved. Education / learning-by-teaching remains excluded from scope.
+
+**The evidence base should constrain proposal claims, not the other way around.**

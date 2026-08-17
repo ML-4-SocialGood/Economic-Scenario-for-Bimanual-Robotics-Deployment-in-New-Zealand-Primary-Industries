@@ -1,4 +1,6 @@
-# Source list
+# Kiwifruit Economic Scenario Source Register
+
+**Status:** Audited source register — Version 1
 
 ## 2026 harvest volume
 

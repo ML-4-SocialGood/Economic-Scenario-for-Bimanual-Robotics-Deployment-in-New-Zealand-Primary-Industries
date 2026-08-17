@@ -1,5 +1,9 @@
 # Evidence Repository Restructure Implementation Plan
 
+> **Historical implementation record — completed 17 August 2026.**
+>
+> This document describes the repository restructuring state before substantive seafood and elderly-care evidence development. It is retained for provenance only and is not current project guidance. For current repository status and operating rules, see [`PROJECT_CONTEXT.md`](../../../PROJECT_CONTEXT.md) and [`AGENTS.md`](../../../AGENTS.md).
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Reorganise the kiwifruit-only documentation repository into three standalone evidence-report tracks while preserving the audited kiwifruit content and its Git history.
