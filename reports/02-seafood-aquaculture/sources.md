@@ -3,6 +3,8 @@
 **Status:** Audited source register — Version 1
 **Evidence reviewed through:** 18 August 2026
 
+Source identifiers S1–S23 correspond one-to-one with References 1–23 in [report.md](report.md).
+
 ## Register conventions
 
 Each entry records the exact role the source is permitted to play. Source categories are:
@@ -278,7 +280,7 @@ Recruitment, company and patent sources are not treated as independent validatio
 - **Organisation/publisher:** Employment New Zealand, Ministry of Business, Innovation and Employment
 - **Publication date:** Rate effective 1 April 2026; update published 9 March 2026
 - **URLs:** [Official rates page](https://www.employment.govt.nz/pay-and-hours/pay-and-wages/minimum-wage/minimum-wage-rates-and-types); [dated official update](https://www.employment.govt.nz/news-and-updates/minimum-wage-is-increasing-on-1-april-2026)
-- **Exact claims supported:** The New Zealand adult minimum wage is NZ$23.95 per hour from 1 April 2026.
+- **Exact claims supported:** The New Zealand adult minimum wage is NZ$23.95 per hour from 1 April 2026. Employment New Zealand also states that employees paid by piece rate must still receive at least the relevant minimum wage for each hour worked.
 - **Evidentiary role:** Supplies the lower direct-wage input as an externally sourced statutory wage floor.
 - **Type:** Primary/official — New Zealand Government employment guidance.
 - **Important limitations:** A statutory floor is not a typical mussel-opener wage, a national opener average or a complete employment-cost measure. It excludes employer on-costs and does not describe piece-rate earnings.
