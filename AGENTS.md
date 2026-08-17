@@ -49,6 +49,10 @@ Do not change its:
 - numeric outputs;
 - interpretation;
 - evidence classification;
+- provenance;
+- sensitivity treatment;
+- commercial context;
+- output-to-impact pathway;
 - limitations
 
 unless the user explicitly asks for a re-audit or revision.
