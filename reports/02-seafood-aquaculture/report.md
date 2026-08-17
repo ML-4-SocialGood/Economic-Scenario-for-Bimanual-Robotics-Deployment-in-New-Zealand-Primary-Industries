@@ -27,14 +27,14 @@ Applying an illustrative 50% reduction to the central 30% base gives **NZ$4.9–
 The evidence supports three research connections:
 
 1. biological variation makes processing a credible context for investigating continual learning;
-2. A New Zealand processor has analysed skilled opening practice using slow-motion worker video, establishing a human-video-to-manipulation knowledge pathway; and
+2. a New Zealand processor has analysed skilled opening practice using slow-motion worker video, establishing a human-video-to-manipulation knowledge pathway; and
 3. the relational structure and documented fault states of automatic opening make runtime failure detection the strongest conceptual connection.
 
 None of these connections establishes field validation, deployment readiness, a processor partnership, access to industry video, realised savings or guaranteed impact.
 
 ## 1. Purpose and Scope
 
-The report is a standalone evidence resource for research, translation and funding development concerning reliable bimanual manipulation in Aotearoa New Zealand. It uses one representative primary-industry context to connect externally sourced evidence, explicit modelling assumptions, derived quantities, interpretation and downstream pathways without merging those categories.
+This technical report supports the University of Auckland 2026 RDF proposal by documenting an auditable evidence base and economic scenario for reliable bimanual manipulation in New Zealand Greenshell™ mussel processing. It uses one representative primary-industry context to connect externally sourced evidence, explicit modelling assumptions, derived quantities, interpretation and downstream pathways without merging those categories.
 
 The scope is:
 
@@ -328,7 +328,7 @@ The relative value of flexible bimanual systems compared with purpose-built mach
 11. Company throughput and cost statements for automatic opening are first-party claims and are not independent operational evaluations.
 12. Patent disclosures show apparatus structure and possible fault states, not measured reliability, field performance or general-purpose bimanual capability.
 13. Biological-variability studies differ in sample, date, site and measured property. They do not establish a causal failure mechanism for current processing machinery.
-14. Video-analysis evidence is an industry profile. It does not establish access, consent for research reuse, suitable data quality or direct transfer to robot learning.
+14. Video-analysis evidence is based primarily on a first-party company account, corroborated by an industry-association profile; it is not an independent evaluation. It does not establish access, consent for research reuse, suitable data quality or direct transfer to robot learning.
 15. Field validation, food-safe systems integration, operational validation, cost validation and industry adoption would all be required before any realised impact.
 
 ## 13. Proposal-Safe Claims
