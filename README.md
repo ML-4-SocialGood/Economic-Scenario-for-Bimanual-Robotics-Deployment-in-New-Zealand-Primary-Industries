@@ -43,11 +43,11 @@ The 2-event and 5-engineer-day assumptions are illustrative modelling assumption
 
 ## Source data
 
-The source register is maintained in [sources/source-list.md](sources/source-list.md). Each entry identifies the source title, organisation or publisher, date, URL, and the exact claim used in this note.
+The source register is maintained in [reports/01-kiwifruit-economic-scenario/sources.md](reports/01-kiwifruit-economic-scenario/sources.md). Each entry identifies the source title, organisation or publisher, date, URL, and the exact claim used in this note.
 
 ## Calculation chain
 
-The auditable formulas and classification of inputs are recorded in [calculations/README.md](calculations/README.md).
+The auditable formulas and classification of inputs are recorded in [reports/01-kiwifruit-economic-scenario/calculations.md](reports/01-kiwifruit-economic-scenario/calculations.md).
 
 ## Sensitivity analysis
 
@@ -94,7 +94,7 @@ These examples provide contextual evidence of investment and translation activit
 
 ## Sources
 
-See [sources/source-list.md](sources/source-list.md).
+See [reports/01-kiwifruit-economic-scenario/sources.md](reports/01-kiwifruit-economic-scenario/sources.md).
 
 ## Version status
 

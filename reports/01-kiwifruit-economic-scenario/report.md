@@ -2,7 +2,7 @@
 
 **Technical Report supporting the University of Auckland 2026 Research Development Fund proposal**
 
-**Status:** Draft technical report — Phase 2 prose draft
+**Status:** Audited technical report — Version 1
 **Date:** August 2026
 
 ## Executive Summary
