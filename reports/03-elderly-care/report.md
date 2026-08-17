@@ -14,7 +14,7 @@ The representative task family is household and instrumental-activity-of-daily-l
 
 New Zealand policy and service evidence establishes the public-good context. Current policy material refers to approximately 900,000 older people and prioritises living well longer, independence, connection, and care in the right place [1]. The Better Later Life strategy projected approximately 1.2 million people aged 65 or older—about 21% of the population—by 2034, including approximately 178,800 people aged 85 or older [2]. In 2022/23, around 80,000 people lived at home and received services including personal care, cooking, cleaning and respite care, while around 32,000 lived in aged residential care [3]. A December 2025 ministerial release separately reported about 115,000 annual aged-care service users, around two-thirds of whom used home and community support services [4]. These figures have different definitions and periods. They establish scale and policy relevance; they are not a robotics-addressable population and are not added together.
 
-The external evidence supports three bounded technical connections. Runtime failure detection is the strongest: in a small older-adult human–robot-interaction pilot, faulty robot conduct reduced perceived trust, and warm social behaviour did not overcome the effect of erroneous performance [13]. Continual learning is the second: users, abilities, preferences, homes, objects and multi-user arrangements are heterogeneous and may change, making older-person assistance a credible downstream context for methods designed to adapt after deployment [12]. Human-video transfer is contextual: daily-living video can contain manipulation-relevant structure, but privacy, consent, governance, representation and human-to-robot transfer remain substantial boundaries [14]. None of these studies validates the proposed RDF methods in older-person assistance.
+The external evidence supports three bounded technical connections. Runtime failure detection is the strongest: in a small older-adult human–robot-interaction pilot, faulty robot conduct reduced perceived trust, and warm social behaviour did not overcome the effect of erroneous performance [13]. Continual learning is the second: older adults differ in abilities, prior automation experience, multi-user and collaborative contexts, mental models, expectations and preferences, including ageing-related changes in ability [12]; variation in home layouts and object sets is a separate deployment consideration, and together these factors make older-person assistance a credible downstream context for methods designed to adapt after deployment. Human-video transfer is contextual: daily-living video can contain manipulation-relevant structure, but privacy, consent, governance, representation and human-to-robot transfer remain substantial boundaries [14]. None of these studies validates the proposed RDF methods in older-person assistance.
 
 The report therefore identifies a conditional results chain, not a deployment claim. RDF outputs could support subsequent assistive-task research, end-user and stakeholder engagement, task-specific usability and safety work, culturally appropriate design, service integration, operational validation and, if justified, adoption. Only after those stages could selected assistance potentially support independence, participation or care capacity. The report contains no monetary model, healthcare-saving estimate, workforce-replacement estimate, or predicted RDF return.
 
@@ -121,11 +121,11 @@ Together, the studies indicate that acceptance is conditional on task, setting, 
 
 ### 4.3 Adaptation to heterogeneous users and homes
 
-Ajaykumar, Pineda and Huang conducted field-study sessions in older adults' homes to examine expectations, experiences and preferences in programming physical robot assistance. They found that ageing-related changes in abilities, prior experience with automation, multi-user and collaborative programming, cognitive exercise and mental-model formation shaped participant experiences and preferences [12].
+Ajaykumar, Pineda and Huang conducted field-study sessions in older adults' homes to examine expectations, experiences and preferences in programming physical robot assistance. The study directly supports heterogeneity in older adults' abilities, prior automation experience, multi-user and collaborative contexts, mental models, expectations and preferences, including ageing-related changes in ability [12].
 
-This evidence supports a bounded inference: **heterogeneous users, abilities, homes and preferences make older-person assistance a credible downstream context for methods designed to adapt after deployment**. It does not prove that continual learning is necessary, accepted or safe in care, and it does not demonstrate the RDF Objective 1 method.
+These user-related findings support a bounded inference: **heterogeneous users, abilities and preferences make older-person assistance a credible downstream context for methods designed to adapt after deployment**. The study does not prove that continual learning is necessary, accepted or safe in care, and it does not demonstrate the RDF Objective 1 method.
 
-Heterogeneity is not confined to individuals. Homes differ in layout, clutter, lighting, surfaces, object sets and the presence of whānau, visitors, pets and support workers. A method that changes after deployment would therefore need constraints, monitoring, reversibility and user control appropriate to a human-facing environment. Those requirements are downstream design considerations, not claims about the current RDF system.
+Separately from the findings of [12], differences in home layout, clutter, lighting, surfaces, object sets and household arrangements—including the presence of whānau, visitors, pets and support workers—are deployment considerations for future home assistance. A method that changes after deployment would therefore need constraints, monitoring, reversibility and user control appropriate to a human-facing environment. These are deployment inferences and downstream design considerations, not findings of [12] or claims about the current RDF system.
 
 ### 4.4 Reliability, errors and trust in human-facing assistance
 
@@ -159,7 +159,7 @@ The evidence connections are intentionally ranked: **Objective 3 is strongest, O
 
 ### 6.1 Objective 1 — continual learning
 
-The RDF objective concerns continual learning after deployment across changes in task, environment and embodiment. Older-person assistance presents a credible downstream context because users, homes, objects, abilities, routines and preferences are heterogeneous and may change. Home-based field evidence shows that older adults' expectations and programming experiences are shaped by differences in abilities, prior automation experience, multi-user settings and mental models [12].
+The RDF objective concerns continual learning after deployment across changes in task, environment and embodiment. Home-based field evidence shows heterogeneity in older adults' abilities, prior automation experience, multi-user and collaborative contexts, mental models, expectations and preferences, including ageing-related changes in ability [12]. Separately, variation in home layouts, object sets and household arrangements is a deployment consideration rather than a finding of [12]. Taken together, these user-related findings and deployment considerations make older-person assistance a credible downstream context for methods designed to adapt after deployment.
 
 The inference is relevance, not performance: this evidence does not show that aged-care providers currently require the proposed method, that autonomous adaptation would be accepted, or that the RDF approach will adapt safely. Any deployment-oriented continual learning would require bounded updates, validation, monitoring, recovery and appropriate human authority.
 
@@ -171,7 +171,7 @@ This is the weakest and most contextual connection. The evidence does not establ
 
 ### 6.3 Objective 3 — runtime failure detection
 
-Runtime failure detection is the strongest connection because unnoticed or continuing failure in a human-facing environment can affect trust and may create physical risk. The older-adult HRI pilot provides direct evidence that erroneous robot conduct can reduce perceived trust in a sensitive interaction, and that social warmth did not offset faulty performance [13].
+Runtime failure detection is the strongest connection because erroneous robot behaviour in a human-facing setting can affect perceived trust [13]. In future physical-assistance settings, failures may also have safety consequences, but those consequences would require separate task-specific hazard analysis and validation.
 
 This supports the operational importance of detecting failure at runtime in a future assistive task family. It does not validate inter-arm failure detection with older adults, prove that the proposed detector improves trust, or turn monitoring into complete safety assurance. Broader hazard controls, hardware safety, fail-safe behaviour and human oversight would still be required.
 
@@ -237,7 +237,7 @@ Future design would need to account for different household structures, language
 
 ## 9. Adoption, Safety and Translation Requirements
 
-Reliable bimanual manipulation research is necessary but not sufficient for care deployment. Any subsequent translation would need to address, in proportion to the selected task and setting:
+Reliable bimanual manipulation research is necessary but not sufficient for care deployment. Any subsequent translation would need to consider and, where applicable, validate or address the following, in proportion to the selected task and setting:
 
 - end-user, whānau and caregiver involvement, acceptability and informed choice;
 - human factors, accessibility and usability;
