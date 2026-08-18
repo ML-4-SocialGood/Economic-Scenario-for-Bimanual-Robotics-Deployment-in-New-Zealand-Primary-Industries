@@ -112,7 +112,7 @@ For new or revised evidence, record:
 - type or classification; and
 - important limitations.
 
-Where a report uses numbered References and a companion `sources.md`, maintain a one-to-one Reference ↔ S-number mapping.
+For new reports, and for substantively revised reports when re-audited, where numbered References are used with a companion `sources.md`, maintain a one-to-one Reference ↔ S-number mapping. The frozen Kiwifruit Version 1 source register retains its pre-existing heading-based structure.
 
 Prefer sources in this order:
 
